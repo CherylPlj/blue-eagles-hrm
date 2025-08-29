@@ -19,7 +19,7 @@
 <template>
   <oxd-form class="orangehrm-installer-page" @submit="toggleModal">
     <oxd-text tag="h5" class="orangehrm-installer-page-title">
-      Welcome to OrangeHRM Starter Version {{ productversion }} Setup Wizard
+      Welcome to Blue Eagles Starter Version {{ productversion }} Setup Wizard
     </oxd-text>
     <br />
     <oxd-text tag="p" class="orangehrm-installer-page-content">
